@@ -76,7 +76,7 @@ Voltage history is stored in a rolling 500-sample buffer per neuron and rendered
 - No synaptic connectivity between neurons — each neuron receives independent input
 - Euler integration rather than Runge-Kutta — introduces small numerical error at large dt
 - Fixed noise model — uniform random perturbation rather than Ornstein-Uhlenbeck process
-- Membrane potential in arbitrary model units rather than calibrated millivolts
+- Membrane potential in mV and time in ms, following Izhikevich (2003); parameters are the published defaults, not fitted to recorded data
 
 ## Known Limitations
 
